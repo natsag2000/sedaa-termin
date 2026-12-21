@@ -31,6 +31,7 @@
 - 16.04. Germany - Bolanden - Das Blaue Haus 8:00 pm
 - 17.04. Germany - Bühl - Schüttekeller 8:00 pm
 - 18.04. Germany - Solingen - Kulturmanagement 5:00 pm
+- 10.07. Czech Republic - Mikulášovice - Festival Eastern Tunes
 - 12.07. Germany - Hilmsen - Altmarkt Festspiele 8:00 pm
 - 24.07. Switzerland - Romainmotier - Centre Culture Henosis
 - 15.08. Belgium - Limburg - Folkfestival Ham
@@ -38,6 +39,8 @@
 - 29.08. Austria - Asparn an der Zaya 8:00 pm
 - 10.09. Germany - Göttingen - Apex 8:00 pm
 - 11.09. Germany - Lauenau - Kesselhaus 8:00 pm
+- 12.09. Germany - Spay am Rhein - Peterskapelle Spay
+- 16.10- Switzerland - Locarno
 - 19.11. Germany - Ilmenau - Kleinod 7:30 pm
 - 20.11. Germany - Templin - Multikulturelles Zentrum 8:00 pm
 - 21.11. Germany - Winsen - Dat Groode Hus 8:00 pm
